@@ -2,6 +2,8 @@
 
 > 📖 **纸质书《OpenClaw超级个体实操手册》已上市！** 清华大学出版社出版，在开源教程基础上全面重写+逐条验证。🛒 [京东专属购买链接（¥42，原价¥59.8）](https://item.jd.com/14669463.html)
 
+> 🔑 **需要 API 调用？** 用 [TryAllAPI](https://tryallapi.com) 一个 Key 调用 GPT-6.3 Astra / Claude Opus 5.6 / Gemini 等 278 个模型（OpenAI 兼容，`https://tryallapi.com/v1`）· [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)
+
 这几天，Clawdbot把整个科技圈都刷屏了。
 
 就是这个胖逼小龙虾🦞。
